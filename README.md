@@ -63,7 +63,7 @@ Avoid modifying the provided `docker-compose.elasticsearch.yaml` file. Instead, 
 To change the minor version of Elasticsearch:
 
 ```bash
-ddev dotenv set .ddev/.env.elasticsearch --elasticsearch-docker-image=elasticsearch:9.0
+ddev dotenv set .ddev/.env.elasticsearch --elasticsearch-docker-image=elasticsearch:9.5.8
 ddev restart
 ```
 

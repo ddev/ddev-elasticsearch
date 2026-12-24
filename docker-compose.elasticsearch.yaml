@@ -3,7 +3,7 @@ services:
   elasticsearch:
     container_name: ddev-${DDEV_SITENAME}-elasticsearch
     hostname: ${DDEV_SITENAME}-elasticsearch
-    image: ${ELASTICSEARCH_DOCKER_IMAGE:-elasticsearch:9.3.3}
+    image: ${ELASTICSEARCH_DOCKER_IMAGE:-elasticsearch:9.6.0}
     expose:
       - "9200"
       - "9300"
