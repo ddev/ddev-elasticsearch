@@ -43,8 +43,8 @@ All Elasticsearch data is stored in a Docker volume, so if you're switching vers
 
 ```bash
 # remove old elasticsearch volume (if this is downgrade)
-ddev stop
-docker volume rm ddev-$(ddev status -j | docker run -i --rm ddev/ddev-utilities jq -r '.raw.name')_elasticsearch
+ddev utility delete-volume elasticsearch
+ddev restart
 ```
 
 ## Usage
@@ -56,7 +56,7 @@ To access the Elasticsearch container from within the web container, use the hos
 
 ### Advanced Customization
 
-Avoid modifying the provided `docker-compose.elasticsearch.yaml` file. Instead, create a `docker-compose.elasticsearch_extras.yaml` file for any customizations. For more information on defining additional services with Docker Compose, please refer to the [official DDEV documentation](https://ddev.readthedocs.io/en/stable/users/extend/custom-compose-files/).
+Avoid modifying the provided `docker-compose.elasticsearch.yaml` file. Instead, create a `docker-compose.elasticsearch_extras.yaml` file for any customizations. For more information on defining additional services with Docker Compose, please refer to the [official DDEV documentation](https://docs.ddev.com/en/stable/users/extend/custom-compose-files/).
 
 ### Minor Version Bump
 
