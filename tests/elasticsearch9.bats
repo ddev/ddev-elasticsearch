@@ -31,7 +31,7 @@ teardown() {
   run ddev add-on get "${DIR}"
   assert_success
 
-  export ELASTICSEARCH_VERSION=9.3.3
+  export ELASTICSEARCH_VERSION=9.6.0
   run ddev dotenv set .ddev/.env.elasticsearch --elasticsearch-docker-image=elasticsearch:${ELASTICSEARCH_VERSION}
   assert_success
   assert_file_exist .ddev/.env.elasticsearch
@@ -50,7 +50,7 @@ teardown() {
   run ddev add-on get "${GITHUB_REPO}"
   assert_success
 
-  export ELASTICSEARCH_VERSION=9.3.3
+  export ELASTICSEARCH_VERSION=9.6.0
   run ddev dotenv set .ddev/.env.elasticsearch --elasticsearch-docker-image=elasticsearch:${ELASTICSEARCH_VERSION}
   assert_success
   assert_file_exist .ddev/.env.elasticsearch

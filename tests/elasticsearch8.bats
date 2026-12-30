@@ -34,7 +34,7 @@ teardown() {
   cp .ddev/elasticsearch/docker-compose.elasticsearch8.yaml .ddev/
   assert_file_exist .ddev/docker-compose.elasticsearch8.yaml
 
-  export ELASTICSEARCH_VERSION=8.10.2
+  export ELASTICSEARCH_VERSION=8.19.26
   run ddev dotenv set .ddev/.env.elasticsearch --elasticsearch-docker-image=elasticsearch:${ELASTICSEARCH_VERSION}
   assert_success
   assert_file_exist .ddev/.env.elasticsearch
@@ -56,7 +56,7 @@ teardown() {
   cp .ddev/elasticsearch/docker-compose.elasticsearch8.yaml .ddev/
   assert_file_exist .ddev/docker-compose.elasticsearch8.yaml
 
-  export ELASTICSEARCH_VERSION=8.10.2
+  export ELASTICSEARCH_VERSION=8.19.26
   run ddev dotenv set .ddev/.env.elasticsearch --elasticsearch-docker-image=elasticsearch:${ELASTICSEARCH_VERSION}
   assert_success
   assert_file_exist .ddev/.env.elasticsearch
