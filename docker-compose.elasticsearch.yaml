@@ -17,7 +17,7 @@ services:
       com.ddev.approot: ${DDEV_APPROOT}
     volumes:
       - elasticsearch:/usr/share/elasticsearch/data
-      - ".:/mnt/ddev_config"
+      - ".:/mnt/ddev_config:ro"
       - ./elasticsearch/config/elasticsearch9.yml:/usr/share/elasticsearch/config/elasticsearch.yml
     healthcheck:
       test: ["CMD-SHELL", "curl --fail -s elasticsearch:9200"]
